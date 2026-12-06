@@ -1,6 +1,6 @@
 # Day 10 – Machine Learning: Model Evaluation & Performance Metrics
 
-## 📚 Today's Learning Topics
+##  Today's Learning Topics
 
 Today I learned how to evaluate Machine Learning models and measure their performance using different evaluation metrics.
 
